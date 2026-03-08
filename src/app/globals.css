@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-50: #eef2ff;
+  --color-navy-100: #e0e7ff;
+  --color-navy-600: #4f63d2;
+  --color-navy-700: #2d4eb5;
+  --color-navy-800: #1e3ea0;
+  --color-navy-900: #162d82;
+  --color-navy-950: #0d1f5c;
+
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Sora", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    @apply text-gray-800 bg-white;
+  }
+}
