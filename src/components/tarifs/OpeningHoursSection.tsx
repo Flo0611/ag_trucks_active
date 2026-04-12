@@ -35,7 +35,7 @@ export default function OpeningHoursSection() {
 
             <div
                 className="bg-amber-50 border border-amber-200 rounded-xl px-5 py-4 text-sm text-amber-800 leading-relaxed">
-                <strong>Note :</strong> Interventions d&apos;urgence disponibles en dehors des
+                <strong>Note : </strong> Interventions d&apos;urgence disponibles en dehors des
                 horaires d&apos;ouverture (nuit, week-end, jours fériés) selon les tarifs dépannage
                 spécifiques.
             </div>

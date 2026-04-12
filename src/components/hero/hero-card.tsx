@@ -55,7 +55,7 @@ export default function HeroCard() {
                 </div>
                 <Link
                     href="/prestations"
-                    className="group flex items-center justify-center gap-2.5 mt-4 w-full bg-accent-light text-blue-deep font-bold text-[15px] px-6 py-3 rounded-xl hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent-light/30 transition-all"
+                    className="group flex items-center justify-center gap-2.5 mt-4 w-full bg-accent-light text-white font-bold text-[15px] px-6 py-3 rounded-xl hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent-light/30 transition-all"
                 >
                     Voir toutes nos prestations
                     <ArrowRight className="w-4.5 h-4.5 transition-transform duration-200 group-hover:translate-x-1"/>

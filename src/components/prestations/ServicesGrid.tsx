@@ -32,7 +32,7 @@ const services: Service[] = [
     },
     {
         icon: AlertCircle,
-        title: "Dépannage et interventions d'urgence",
+        title: "Dépannage et intervention d'urgence",
         description: "Service rapide disponible sur site pour vos urgences",
     },
 ];

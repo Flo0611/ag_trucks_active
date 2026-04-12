@@ -1,4 +1,3 @@
-import Link from "next/link";
 import {Wrench} from "lucide-react";
 
 export default function Footer() {
@@ -51,24 +50,24 @@ export default function Footer() {
                         <h3 className="font-semibold text-sm mb-4 text-white/90 tracking-wide uppercase">
                             Informations légales
                         </h3>
-                        <ul className="space-y-2 text-sm">
-                            <li>
-                                <Link
-                                    href="/mentions-legales"
-                                    className="text-white/50 hover:text-white/80 transition-colors"
-                                >
-                                    Mentions légales
-                                </Link>
-                            </li>
-                            <li>
-                                <Link
-                                    href="/cgv"
-                                    className="text-white/50 hover:text-white/80 transition-colors"
-                                >
-                                    Conditions générales de vente
-                                </Link>
-                            </li>
-                        </ul>
+                        {/*<ul className="space-y-2 text-sm">*/}
+                        {/*    <li>*/}
+                        {/*        <Link*/}
+                        {/*            href="/mentions-legales"*/}
+                        {/*            className="text-white/50 hover:text-white/80 transition-colors"*/}
+                        {/*        >*/}
+                        {/*            Mentions légales*/}
+                        {/*        </Link>*/}
+                        {/*    </li>*/}
+                        {/*    <li>*/}
+                        {/*        <Link*/}
+                        {/*            href="/cgv"*/}
+                        {/*            className="text-white/50 hover:text-white/80 transition-colors"*/}
+                        {/*        >*/}
+                        {/*            Conditions générales de vente*/}
+                        {/*        </Link>*/}
+                        {/*    </li>*/}
+                        {/*</ul>*/}
                     </div>
                 </div>
 

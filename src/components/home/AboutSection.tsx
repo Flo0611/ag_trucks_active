@@ -2,8 +2,14 @@ export default function AboutSection() {
     return (
         <section className="max-w-3xl mx-auto px-4 sm:px-6 py-16">
             <div className={'flex items-center justify-center mb-10'}>
-                <img src={'/assets/logo2.svg'} alt="Logo AG Truck" className={'w-96 self-center'}/>
+                <img src={'/assets/logo2.svg'}
+                     alt="Logo AG Truck Active - Mécanique mobile poids lourds à Brive-la-Gaillarde"
+                     className={'w-96 self-center'}/>
             </div>
+            <h2 className="text-2xl font-bold text-gray-900 text-center mb-5"
+                style={{fontFamily: "var(--font-display)"}}>
+                Présentation
+            </h2>
             <div className="space-y-5 text-gray-600 leading-relaxed text-[15px] text-justify">
                 <p>
                     <strong className="text-gray-900">AG TRUCK ACTIVE</strong> est une entreprise

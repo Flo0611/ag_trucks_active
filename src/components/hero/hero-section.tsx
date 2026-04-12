@@ -10,7 +10,7 @@ export default function HeroSectionHome() {
             {/* Background image – object-top keeps the top of the vertical photo visible */}
             <Image
                 src="/assets/background3.png"
-                alt=""
+                alt="Mécanicien mobile poids lourds AG Truck Active en intervention sur site"
                 fill
                 priority
                 className="object-cover object-left-top pointer-events-none absolute inset-0 w-full h-full"
