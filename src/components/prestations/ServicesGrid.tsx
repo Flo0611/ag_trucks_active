@@ -13,7 +13,7 @@ const services: Service[] = [
     {
         icon: Search,
         title: "Diagnostic électrique et mécanique",
-        description: "Analyse approfondie de vos véhicules pour identifier les pannes [saut de ligne] Lecture des codes défauts",
+        description: "Analyse approfondie de vos véhicules pour identifier les pannes\nLecture des codes défauts",
     },
     {
         icon: Wrench,

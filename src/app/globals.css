@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+  /* Navy palette */
   --color-navy-50: #eef2ff;
   --color-navy-100: #e0e7ff;
   --color-navy-600: #4f63d2;
@@ -9,8 +10,29 @@
   --color-navy-900: #162d82;
   --color-navy-950: #0d1f5c;
 
+  /* Hero blue palette */
+  --color-blue-deep: #0a1a4a;
+  --color-blue-dark: #0f2460;
+  --color-blue: #1a2f7a;
+  --color-blue-mid: #2550c8;
+  --color-blue-light: #4a90e2;
+
+  /* Accent */
+  --color-accent: #4a90e2;
+  --color-accent-light: #6cb4ff;
+
+  /* Fonts */
   --font-sans: "DM Sans", sans-serif;
   --font-display: "Sora", sans-serif;
+  --font-condensed: "Barlow Condensed", sans-serif;
+
+  /* Animations */
+  --animate-blink: blink 1.8s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
 }
 
 @layer base {
@@ -21,5 +43,22 @@
   body {
     font-family: var(--font-sans);
     @apply text-gray-800 bg-white;
+  }
+}
+
+@layer utilities {
+  /* Grid pattern overlay for hero */
+  .grid-pattern {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  /* Text stroke / outline effect */
+  .text-stroke {
+    color: transparent;
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.35);
   }
 }

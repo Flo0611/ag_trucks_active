@@ -21,7 +21,7 @@ export default function IconCard({
           <Icon className="w-7 h-7 text-[#1a2f7a]" strokeWidth={1.5} />
         </div>
         <h3 className="font-semibold text-gray-900 mb-1.5 text-[15px]">{title}</h3>
-        <p className="text-gray-500 text-sm leading-relaxed">{description}</p>
+        <p className="text-gray-500 text-sm leading-relaxed whitespace-pre-line">{description}</p>
       </div>
     );
   }
@@ -32,7 +32,7 @@ export default function IconCard({
         <Icon className="w-5 h-5 text-[#1a2f7a]" strokeWidth={1.75} />
       </div>
       <h3 className="font-semibold text-gray-900 mb-1.5 text-[15px] leading-snug">{title}</h3>
-      <p className="text-gray-500 text-sm leading-relaxed">{description}</p>
+      <p className="text-gray-500 text-sm leading-relaxed whitespace-pre-line">{description}</p>
     </div>
   );
 }

@@ -1,4 +1,4 @@
-import { ClipboardList, CalendarDays, Wrench } from "lucide-react";
+import { ClipboardList, PhoneCall, Wrench } from "lucide-react";
 
 const steps = [
   {
@@ -8,16 +8,16 @@ const steps = [
     description: "Renseignez les informations sur votre véhicule et la nature de l'intervention souhaitée.",
   },
   {
-    icon: CalendarDays,
+    icon: PhoneCall,
     step: "2",
-    title: "Choisissez votre créneau",
-    description: "Sélectionnez la date et l'heure qui vous conviennent parmi nos disponibilités.",
+    title: "Nous vous recontactons",
+    description: "Notre équipe vous rappelle pour confirmer les détails et organiser l'intervention.",
   },
   {
     icon: Wrench,
     step: "3",
-    title: "Confirmation & intervention",
-    description: "Nous confirmons votre rendez-vous et intervenons directement sur site.",
+    title: "Intervention sur site",
+    description: "Nous intervenons directement sur votre site, à la date convenue ensemble.",
   },
 ];
 

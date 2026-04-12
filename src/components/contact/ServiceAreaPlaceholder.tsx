@@ -3,7 +3,7 @@ import SectionTitle from "@/components/ui/SectionTitle";
 
 export default function ServiceAreaPlaceholder() {
   return (
-    <div className="mt-14">
+    <div>
       <SectionTitle>Notre Zone d&apos;Intervention</SectionTitle>
       <div className="bg-white border border-gray-200 rounded-2xl p-10 shadow-sm text-center">
         <div className="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center mx-auto mb-4">

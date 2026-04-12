@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { DM_Sans, Sora } from "next/font/google";
+import { DM_Sans, Sora, Barlow_Condensed } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import EmergencyButton from "@/components/ui/EmergencyButton";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -16,8 +17,14 @@ const sora = Sora({
   weight: ["600", "700", "800"],
 });
 
+const barlowCondensed = Barlow_Condensed({
+  subsets: ["latin"],
+  variable: "--font-condensed",
+  weight: ["700", "800", "900"],
+});
+
 export const metadata: Metadata = {
-  title: "AG Trucks Active – Mécanique Mobile Poids Lourds",
+  title: "AG Truck Active – Mécanique Mobile Poids Lourds",
   description:
     "Spécialiste en mécanique mobile poids lourds et véhicules particuliers. Interventions rapides dans un rayon de 50 km autour de Brive-la-Gaillarde.",
 };
@@ -28,11 +35,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="fr" className={`${dmSans.variable} ${sora.variable}`}>
+    <html lang="fr" className={`${dmSans.variable} ${sora.variable} ${barlowCondensed.variable}`}>
       <body className="min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <EmergencyButton />
       </body>
     </html>
   );

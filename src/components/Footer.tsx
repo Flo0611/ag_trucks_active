@@ -14,7 +14,7 @@ export default function Footer() {
                             </div>
                             <span className="font-bold text-sm tracking-wide"
                                   style={{fontFamily: "var(--font-display)"}}>
-                AG TRUCKS ACTIVE
+                AG TRUCK ACTIVE
               </span>
                         </div>
                         <p className="text-white/50 text-sm leading-relaxed">
@@ -73,7 +73,7 @@ export default function Footer() {
                 </div>
 
                 <div className="border-t border-white/10 mt-10 pt-6 text-center text-white/30 text-xs">
-                    © {new Date().getFullYear()} AG TRUCKS ACTIVE – Tous droits réservés
+                    © {new Date().getFullYear()} AG TRUCK ACTIVE – Tous droits réservés
                 </div>
             </div>
         </footer>

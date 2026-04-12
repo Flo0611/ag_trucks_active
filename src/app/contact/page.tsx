@@ -10,9 +10,10 @@ export default function ContactPage() {
                 subtitle="N'hésitez pas à nous contacter pour toute demande d'information ou de devis"
             />
             <section className="max-w-5xl mx-auto px-4 sm:px-6 py-16">
-                <ContactInfoSection/>
-                {/*<QuoteCard />*/}
-                <ServiceAreaPlaceholder/>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <ContactInfoSection/>
+                    <ServiceAreaPlaceholder/>
+                </div>
             </section>
         </>
     );
