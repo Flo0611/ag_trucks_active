@@ -35,7 +35,7 @@ export default function ContactInfoSection() {
 
                 <ContactInfoItem icon={Clock} label="Horaires">
                     <p className="text-gray-500 text-sm">Lundi – Vendredi : 8h – 18h</p>
-                    <p className="text-gray-500 text-sm">Samedi : 8h – 12h</p>
+                    <p className="text-gray-500 text-sm">Samedi : 8h – 12h (sur rendez-vous)</p>
                 </ContactInfoItem>
             </div>
         </div>

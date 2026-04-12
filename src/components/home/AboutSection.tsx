@@ -4,7 +4,7 @@ export default function AboutSection() {
             <div className={'flex items-center justify-center mb-10'}>
                 <img src={'/assets/logo2.svg'} alt="Logo AG Truck" className={'w-96 self-center'}/>
             </div>
-            <div className="space-y-5 text-gray-600 leading-relaxed text-[15px]">
+            <div className="space-y-5 text-gray-600 leading-relaxed text-[15px] text-justify">
                 <p>
                     <strong className="text-gray-900">AG TRUCK ACTIVE</strong> est une entreprise
                     spécialisée dans la mécanique mobile poids lourds et véhicules particuliers, fondée
