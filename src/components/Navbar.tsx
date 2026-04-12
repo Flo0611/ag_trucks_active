@@ -9,6 +9,7 @@ const links = [
   { href: "/", label: "Accueil" },
   { href: "/prestations", label: "Prestations" },
   { href: "/tarifs", label: "Tarifs & Horaires" },
+  { href: "/rendez-vous", label: "Rendez-vous" },
   { href: "/contact", label: "Contact" },
 ];
 
