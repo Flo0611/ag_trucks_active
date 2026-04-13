@@ -119,12 +119,12 @@ export default function RootLayout({
     return (
         <html lang="fr" className={`${dmSans.variable} ${sora.variable} ${barlowCondensed.variable}`}>
         <body className="min-h-screen flex flex-col">
-        <Analytics/>
         <JsonLd/>
         <Navbar/>
         <main className="flex-1">{children}</main>
         <Footer/>
         <EmergencyButton/>
+        <Analytics/>
         </body>
         </html>
     );
