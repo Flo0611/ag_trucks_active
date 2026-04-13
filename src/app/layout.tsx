@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import EmergencyButton from "@/components/ui/EmergencyButton";
 import {JsonLd} from "@/components/seo/JsonLd";
 import React from "react";
+import {Analytics} from "@vercel/analytics/next"
 
 const dmSans = DM_Sans({
     subsets: ["latin"],
@@ -118,6 +119,7 @@ export default function RootLayout({
     return (
         <html lang="fr" className={`${dmSans.variable} ${sora.variable} ${barlowCondensed.variable}`}>
         <body className="min-h-screen flex flex-col">
+        <Analytics/>
         <JsonLd/>
         <Navbar/>
         <main className="flex-1">{children}</main>
