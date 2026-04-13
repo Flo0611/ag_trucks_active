@@ -7,6 +7,7 @@ import EmergencyButton from "@/components/ui/EmergencyButton";
 import {JsonLd} from "@/components/seo/JsonLd";
 import React from "react";
 import {Analytics} from "@vercel/analytics/next"
+import {SpeedInsights} from "@vercel/speed-insights/next"
 
 const dmSans = DM_Sans({
     subsets: ["latin"],
@@ -125,6 +126,7 @@ export default function RootLayout({
         <Footer/>
         <EmergencyButton/>
         <Analytics/>
+        <SpeedInsights/>
         </body>
         </html>
     );
