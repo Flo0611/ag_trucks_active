@@ -25,17 +25,17 @@ export default function PricingTable({ title, subtitle, rows }: PricingTableProp
         <table className="w-full text-sm">
           <thead>
             <tr className="bg-[#1a2f7a] text-white">
-              <th className="text-left px-5 py-3.5 font-semibold">Prestation</th>
-              <th className="text-right px-5 py-3.5 font-semibold">HT</th>
-              <th className="text-right px-5 py-3.5 font-semibold">TTC</th>
+              <th className="text-left px-3 sm:px-5 py-3.5 font-semibold">Prestation</th>
+              <th className="text-right px-3 sm:px-5 py-3.5 font-semibold whitespace-nowrap">HT</th>
+              <th className="text-right px-3 sm:px-5 py-3.5 font-semibold whitespace-nowrap">TTC</th>
             </tr>
           </thead>
           <tbody>
             {rows.map((row, index) => (
               <tr key={row.service} className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}>
-                <td className="px-5 py-3.5 text-gray-700">{row.service}</td>
-                <td className="px-5 py-3.5 text-right text-gray-700">{row.priceExTax}</td>
-                <td className="px-5 py-3.5 text-right text-gray-700 font-medium">{row.priceIncTax}</td>
+                <td className="px-3 sm:px-5 py-3.5 text-gray-700">{row.service}</td>
+                <td className="px-3 sm:px-5 py-3.5 text-right text-gray-700 whitespace-nowrap">{row.priceExTax}</td>
+                <td className="px-3 sm:px-5 py-3.5 text-right text-gray-700 font-medium whitespace-nowrap">{row.priceIncTax}</td>
               </tr>
             ))}
           </tbody>
